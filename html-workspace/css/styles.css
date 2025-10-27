@@ -1,0 +1,27 @@
+:root { --bg: #f8f9fb; --accent: #0078d4; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 0;
+  padding: 2rem;
+  background: var(--bg);
+  color: #111;
+}
+
+header h1 {
+  color: var(--accent);
+  margin: 0 0 1rem 0;
+}
+
+button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.95;
+}
